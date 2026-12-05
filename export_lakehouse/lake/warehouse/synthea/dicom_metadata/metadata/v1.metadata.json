@@ -1,0 +1,118 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "c779718b-7cac-4aa5-944d-5ffd48954193",
+  "location" : "s3a://lakehouse/lake/warehouse/synthea/dicom_metadata",
+  "last-sequence-number" : 1,
+  "last-updated-ms" : 1796423739130,
+  "last-column-id" : 10,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "object_key",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 2,
+      "name" : "size_bytes",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 3,
+      "name" : "Modality",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 4,
+      "name" : "Rows",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 5,
+      "name" : "Columns",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 6,
+      "name" : "BitsAllocated",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 7,
+      "name" : "BodyPartExamined",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 8,
+      "name" : "StudyDescription",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 9,
+      "name" : "SeriesDescription",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 10,
+      "name" : "Manufacturer",
+      "required" : false,
+      "type" : "string"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ ]
+  } ],
+  "last-partition-id" : 999,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "root",
+    "write.parquet.compression-codec" : "zstd"
+  },
+  "current-snapshot-id" : 709887619076679355,
+  "refs" : {
+    "main" : {
+      "snapshot-id" : 709887619076679355,
+      "type" : "branch"
+    }
+  },
+  "snapshots" : [ {
+    "sequence-number" : 1,
+    "snapshot-id" : 709887619076679355,
+    "timestamp-ms" : 1796423739130,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1796423632995",
+      "added-data-files" : "1",
+      "added-records" : "10",
+      "added-files-size" : "3978",
+      "changed-partition-count" : "1",
+      "total-records" : "10",
+      "total-files-size" : "3978",
+      "total-data-files" : "1",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0",
+      "engine-version" : "3.5.3",
+      "app-id" : "local-1796423632995",
+      "engine-name" : "spark",
+      "iceberg-version" : "Apache Iceberg 1.6.1 (commit 8e9d59d299be42b0bca9461457cd1e95dbaad086)"
+    },
+    "manifest-list" : "s3a://lakehouse/lake/warehouse/synthea/dicom_metadata/metadata/snap-709887619076679355-1-1ca20bd7-0558-4956-824b-4f1b7baa4d8b.avro",
+    "schema-id" : 0
+  } ],
+  "statistics" : [ ],
+  "partition-statistics" : [ ],
+  "snapshot-log" : [ {
+    "timestamp-ms" : 1796423739130,
+    "snapshot-id" : 709887619076679355
+  } ],
+  "metadata-log" : [ ]
+}

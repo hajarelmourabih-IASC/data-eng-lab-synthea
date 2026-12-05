@@ -1,0 +1,173 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "d6329981-5d93-43f6-a34d-e3906b96d30f",
+  "location" : "s3a://lakehouse/lake/warehouse/synthea/payers",
+  "last-sequence-number" : 1,
+  "last-updated-ms" : 1796423701893,
+  "last-column-id" : 21,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "Id",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 2,
+      "name" : "NAME",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 3,
+      "name" : "ADDRESS",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 4,
+      "name" : "CITY",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 5,
+      "name" : "STATE_HEADQUARTERED",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 6,
+      "name" : "ZIP",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 7,
+      "name" : "PHONE",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 8,
+      "name" : "AMOUNT_COVERED",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 9,
+      "name" : "AMOUNT_UNCOVERED",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 10,
+      "name" : "REVENUE",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 11,
+      "name" : "COVERED_ENCOUNTERS",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 12,
+      "name" : "UNCOVERED_ENCOUNTERS",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 13,
+      "name" : "COVERED_MEDICATIONS",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 14,
+      "name" : "UNCOVERED_MEDICATIONS",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 15,
+      "name" : "COVERED_PROCEDURES",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 16,
+      "name" : "UNCOVERED_PROCEDURES",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 17,
+      "name" : "COVERED_IMMUNIZATIONS",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 18,
+      "name" : "UNCOVERED_IMMUNIZATIONS",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 19,
+      "name" : "UNIQUE_CUSTOMERS",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 20,
+      "name" : "QOLS_AVG",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 21,
+      "name" : "MEMBER_MONTHS",
+      "required" : false,
+      "type" : "int"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ ]
+  } ],
+  "last-partition-id" : 999,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "root",
+    "write.parquet.compression-codec" : "zstd"
+  },
+  "current-snapshot-id" : 4489660359720222224,
+  "refs" : {
+    "main" : {
+      "snapshot-id" : 4489660359720222224,
+      "type" : "branch"
+    }
+  },
+  "snapshots" : [ {
+    "sequence-number" : 1,
+    "snapshot-id" : 4489660359720222224,
+    "timestamp-ms" : 1796423701893,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1796423632995",
+      "added-data-files" : "1",
+      "added-records" : "10",
+      "added-files-size" : "7576",
+      "changed-partition-count" : "1",
+      "total-records" : "10",
+      "total-files-size" : "7576",
+      "total-data-files" : "1",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0",
+      "engine-version" : "3.5.3",
+      "app-id" : "local-1796423632995",
+      "engine-name" : "spark",
+      "iceberg-version" : "Apache Iceberg 1.6.1 (commit 8e9d59d299be42b0bca9461457cd1e95dbaad086)"
+    },
+    "manifest-list" : "s3a://lakehouse/lake/warehouse/synthea/payers/metadata/snap-4489660359720222224-1-0802e5b8-be34-484a-8b10-6955fff89fe9.avro",
+    "schema-id" : 0
+  } ],
+  "statistics" : [ ],
+  "partition-statistics" : [ ],
+  "snapshot-log" : [ {
+    "timestamp-ms" : 1796423701893,
+    "snapshot-id" : 4489660359720222224
+  } ],
+  "metadata-log" : [ ]
+}

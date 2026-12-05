@@ -1,0 +1,123 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "ae984a54-834c-45be-8a13-86b21948b93d",
+  "location" : "s3a://lakehouse/lake/warehouse/synthea/organizations",
+  "last-sequence-number" : 1,
+  "last-updated-ms" : 1796423699359,
+  "last-column-id" : 11,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "Id",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 2,
+      "name" : "NAME",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 3,
+      "name" : "ADDRESS",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 4,
+      "name" : "CITY",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 5,
+      "name" : "STATE",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 6,
+      "name" : "ZIP",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 7,
+      "name" : "LAT",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 8,
+      "name" : "LON",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 9,
+      "name" : "PHONE",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 10,
+      "name" : "REVENUE",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 11,
+      "name" : "UTILIZATION",
+      "required" : false,
+      "type" : "int"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ ]
+  } ],
+  "last-partition-id" : 999,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "root",
+    "write.parquet.compression-codec" : "zstd"
+  },
+  "current-snapshot-id" : 5793926419697632522,
+  "refs" : {
+    "main" : {
+      "snapshot-id" : 5793926419697632522,
+      "type" : "branch"
+    }
+  },
+  "snapshots" : [ {
+    "sequence-number" : 1,
+    "snapshot-id" : 5793926419697632522,
+    "timestamp-ms" : 1796423699359,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1796423632995",
+      "added-data-files" : "1",
+      "added-records" : "2535",
+      "added-files-size" : "142493",
+      "changed-partition-count" : "1",
+      "total-records" : "2535",
+      "total-files-size" : "142493",
+      "total-data-files" : "1",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0",
+      "engine-version" : "3.5.3",
+      "app-id" : "local-1796423632995",
+      "engine-name" : "spark",
+      "iceberg-version" : "Apache Iceberg 1.6.1 (commit 8e9d59d299be42b0bca9461457cd1e95dbaad086)"
+    },
+    "manifest-list" : "s3a://lakehouse/lake/warehouse/synthea/organizations/metadata/snap-5793926419697632522-1-49b30368-a299-4c60-af84-8c3bd73332c3.avro",
+    "schema-id" : 0
+  } ],
+  "statistics" : [ ],
+  "partition-statistics" : [ ],
+  "snapshot-log" : [ {
+    "timestamp-ms" : 1796423699359,
+    "snapshot-id" : 5793926419697632522
+  } ],
+  "metadata-log" : [ ]
+}

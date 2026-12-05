@@ -45,3 +45,21 @@
 - Sans exemple de JSON dans le prompt, llama3.2 repond {}.
 - Disque presque plein : verifier l'espace avant Spark ou Ollama.
 - Ne jamais partager infra/.env (cles MinIO) ni le mot de passe Neo4j.
+
+## Comment les donnees sont stockees dans MinIO
+- Bucket landing (Bronze, donnees brutes) : synthea/csv (16 tables), synthea/dna (889 fichiers),
+  synthea/fhir, synthea/dicom.
+- Bucket lakehouse (Silver et Gold, tables Iceberg au format Parquet) :
+  lake/warehouse/synthea/ = 19 tables Silver (16 CSV, dna_variants, fhir_resources, dicom_metadata),
+  lake/warehouse/gold/ = 5 tables Gold (patients_par_genre, encounters_par_classe, top_conditions,
+  fhir_par_type, dicom_par_modalite). Chaque table a un dossier data (Parquet) et metadata (Iceberg).
+- Verification : scripts/verify_lakehouse.py, verify_counts.py, verify_gold.py.
+
+## Ordre pour tout recreer (data-eng-lab deja installe)
+1. Demarrer MinIO (Docker), creer les buckets landing et lakehouse.
+2. Bronze : dezipper landing_synthea.zip (recu par Drive) et le charger dans le bucket landing,
+   ou le retelecharger avec scripts/transfer_synthea_to_minio.py.
+3. Silver et Gold : scripts/lakehouse_io.py import (tables exportees dans export_lakehouse/).
+4. Graphe : scripts/import_graph_full.py (710 noeuds, 1004 relations), ou refaire la chaine
+   graphe_final.py puis pipeline_graphe.py puis charger_doublons.py.
+5. LLM : ollama pull llama3.2, puis scripts/annoter_llm.py.

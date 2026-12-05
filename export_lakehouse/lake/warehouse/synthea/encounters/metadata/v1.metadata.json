@@ -1,0 +1,143 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "883c980b-51f7-494d-9398-a4a023e562b9",
+  "location" : "s3a://lakehouse/lake/warehouse/synthea/encounters",
+  "last-sequence-number" : 1,
+  "last-updated-ms" : 1796423666520,
+  "last-column-id" : 15,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "Id",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 2,
+      "name" : "START",
+      "required" : false,
+      "type" : "timestamptz"
+    }, {
+      "id" : 3,
+      "name" : "STOP",
+      "required" : false,
+      "type" : "timestamptz"
+    }, {
+      "id" : 4,
+      "name" : "PATIENT",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 5,
+      "name" : "ORGANIZATION",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 6,
+      "name" : "PROVIDER",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 7,
+      "name" : "PAYER",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 8,
+      "name" : "ENCOUNTERCLASS",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 9,
+      "name" : "CODE",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 10,
+      "name" : "DESCRIPTION",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 11,
+      "name" : "BASE_ENCOUNTER_COST",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 12,
+      "name" : "TOTAL_CLAIM_COST",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 13,
+      "name" : "PAYER_COVERAGE",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 14,
+      "name" : "REASONCODE",
+      "required" : false,
+      "type" : "long"
+    }, {
+      "id" : 15,
+      "name" : "REASONDESCRIPTION",
+      "required" : false,
+      "type" : "string"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ ]
+  } ],
+  "last-partition-id" : 999,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "root",
+    "write.parquet.compression-codec" : "zstd"
+  },
+  "current-snapshot-id" : 3194460334863554463,
+  "refs" : {
+    "main" : {
+      "snapshot-id" : 3194460334863554463,
+      "type" : "branch"
+    }
+  },
+  "snapshots" : [ {
+    "sequence-number" : 1,
+    "snapshot-id" : 3194460334863554463,
+    "timestamp-ms" : 1796423666520,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1796423632995",
+      "added-data-files" : "12",
+      "added-records" : "285339",
+      "added-files-size" : "10886712",
+      "changed-partition-count" : "1",
+      "total-records" : "285339",
+      "total-files-size" : "10886712",
+      "total-data-files" : "12",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0",
+      "engine-version" : "3.5.3",
+      "app-id" : "local-1796423632995",
+      "engine-name" : "spark",
+      "iceberg-version" : "Apache Iceberg 1.6.1 (commit 8e9d59d299be42b0bca9461457cd1e95dbaad086)"
+    },
+    "manifest-list" : "s3a://lakehouse/lake/warehouse/synthea/encounters/metadata/snap-3194460334863554463-1-eef66da8-3231-4b1d-964f-ebbffc3ebf1f.avro",
+    "schema-id" : 0
+  } ],
+  "statistics" : [ ],
+  "partition-statistics" : [ ],
+  "snapshot-log" : [ {
+    "timestamp-ms" : 1796423666520,
+    "snapshot-id" : 3194460334863554463
+  } ],
+  "metadata-log" : [ ]
+}

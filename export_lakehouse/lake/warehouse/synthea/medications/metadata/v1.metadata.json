@@ -1,0 +1,133 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "444e8504-55b1-47df-803c-ea61a3d57461",
+  "location" : "s3a://lakehouse/lake/warehouse/synthea/medications",
+  "last-sequence-number" : 1,
+  "last-updated-ms" : 1796423678333,
+  "last-column-id" : 13,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "START",
+      "required" : false,
+      "type" : "timestamptz"
+    }, {
+      "id" : 2,
+      "name" : "STOP",
+      "required" : false,
+      "type" : "timestamptz"
+    }, {
+      "id" : 3,
+      "name" : "PATIENT",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 4,
+      "name" : "PAYER",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 5,
+      "name" : "ENCOUNTER",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 6,
+      "name" : "CODE",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 7,
+      "name" : "DESCRIPTION",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 8,
+      "name" : "BASE_COST",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 9,
+      "name" : "PAYER_COVERAGE",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 10,
+      "name" : "DISPENSES",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 11,
+      "name" : "TOTALCOST",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 12,
+      "name" : "REASONCODE",
+      "required" : false,
+      "type" : "long"
+    }, {
+      "id" : 13,
+      "name" : "REASONDESCRIPTION",
+      "required" : false,
+      "type" : "string"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ ]
+  } ],
+  "last-partition-id" : 999,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "root",
+    "write.parquet.compression-codec" : "zstd"
+  },
+  "current-snapshot-id" : 3691795849930327810,
+  "refs" : {
+    "main" : {
+      "snapshot-id" : 3691795849930327810,
+      "type" : "branch"
+    }
+  },
+  "snapshots" : [ {
+    "sequence-number" : 1,
+    "snapshot-id" : 3691795849930327810,
+    "timestamp-ms" : 1796423678333,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1796423632995",
+      "added-data-files" : "12",
+      "added-records" : "371210",
+      "added-files-size" : "11024302",
+      "changed-partition-count" : "1",
+      "total-records" : "371210",
+      "total-files-size" : "11024302",
+      "total-data-files" : "12",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0",
+      "engine-version" : "3.5.3",
+      "app-id" : "local-1796423632995",
+      "engine-name" : "spark",
+      "iceberg-version" : "Apache Iceberg 1.6.1 (commit 8e9d59d299be42b0bca9461457cd1e95dbaad086)"
+    },
+    "manifest-list" : "s3a://lakehouse/lake/warehouse/synthea/medications/metadata/snap-3691795849930327810-1-146802b5-b18f-4106-b74a-f946a6c38cbb.avro",
+    "schema-id" : 0
+  } ],
+  "statistics" : [ ],
+  "partition-statistics" : [ ],
+  "snapshot-log" : [ {
+    "timestamp-ms" : 1796423678333,
+    "snapshot-id" : 3691795849930327810
+  } ],
+  "metadata-log" : [ ]
+}

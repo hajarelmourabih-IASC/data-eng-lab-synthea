@@ -1,0 +1,128 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "bcd4d2c0-606e-4287-a9bd-cd2aa1235f1d",
+  "location" : "s3a://lakehouse/lake/warehouse/synthea/dna_variants",
+  "last-sequence-number" : 1,
+  "last-updated-ms" : 1796423715489,
+  "last-column-id" : 12,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "INDEX",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 2,
+      "name" : "INDEX_PREFIX",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 3,
+      "name" : "CHROMOSOME",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 4,
+      "name" : "LOCATION",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 5,
+      "name" : "STRAND",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 6,
+      "name" : "ANCESTRAL_ALLELE",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 7,
+      "name" : "VARIANT_ALLELE_LIST",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 8,
+      "name" : "GENE",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 9,
+      "name" : "CLINICAL_SIGNIFICANCE",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 10,
+      "name" : "ALLELE",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 11,
+      "name" : "VARIANT",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 12,
+      "name" : "source_file",
+      "required" : false,
+      "type" : "string"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ ]
+  } ],
+  "last-partition-id" : 999,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "root",
+    "write.parquet.compression-codec" : "zstd"
+  },
+  "current-snapshot-id" : 4170039520759828493,
+  "refs" : {
+    "main" : {
+      "snapshot-id" : 4170039520759828493,
+      "type" : "branch"
+    }
+  },
+  "snapshots" : [ {
+    "sequence-number" : 1,
+    "snapshot-id" : 4170039520759828493,
+    "timestamp-ms" : 1796423715489,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1796423632995",
+      "added-data-files" : "28",
+      "added-records" : "286258",
+      "added-files-size" : "404899",
+      "changed-partition-count" : "1",
+      "total-records" : "286258",
+      "total-files-size" : "404899",
+      "total-data-files" : "28",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0",
+      "engine-version" : "3.5.3",
+      "app-id" : "local-1796423632995",
+      "engine-name" : "spark",
+      "iceberg-version" : "Apache Iceberg 1.6.1 (commit 8e9d59d299be42b0bca9461457cd1e95dbaad086)"
+    },
+    "manifest-list" : "s3a://lakehouse/lake/warehouse/synthea/dna_variants/metadata/snap-4170039520759828493-1-cc856cdc-6fe4-43ef-aaf4-7e4fff242143.avro",
+    "schema-id" : 0
+  } ],
+  "statistics" : [ ],
+  "partition-statistics" : [ ],
+  "snapshot-log" : [ {
+    "timestamp-ms" : 1796423715489,
+    "snapshot-id" : 4170039520759828493
+  } ],
+  "metadata-log" : [ ]
+}

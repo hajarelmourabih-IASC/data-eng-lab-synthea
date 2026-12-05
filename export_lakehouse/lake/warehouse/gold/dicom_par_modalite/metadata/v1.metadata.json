@@ -1,0 +1,78 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "fd4c95fa-3bb6-41b6-81aa-da590e3b25f6",
+  "location" : "s3a://lakehouse/lake/warehouse/gold/dicom_par_modalite",
+  "last-sequence-number" : 1,
+  "last-updated-ms" : 1796423744393,
+  "last-column-id" : 2,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "Modality",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 2,
+      "name" : "nb_images",
+      "required" : false,
+      "type" : "long"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ ]
+  } ],
+  "last-partition-id" : 999,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "root",
+    "write.parquet.compression-codec" : "zstd"
+  },
+  "current-snapshot-id" : 2338065581592740413,
+  "refs" : {
+    "main" : {
+      "snapshot-id" : 2338065581592740413,
+      "type" : "branch"
+    }
+  },
+  "snapshots" : [ {
+    "sequence-number" : 1,
+    "snapshot-id" : 2338065581592740413,
+    "timestamp-ms" : 1796423744393,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1796423632995",
+      "added-data-files" : "1",
+      "added-records" : "1",
+      "added-files-size" : "675",
+      "changed-partition-count" : "1",
+      "total-records" : "1",
+      "total-files-size" : "675",
+      "total-data-files" : "1",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0",
+      "engine-version" : "3.5.3",
+      "app-id" : "local-1796423632995",
+      "engine-name" : "spark",
+      "iceberg-version" : "Apache Iceberg 1.6.1 (commit 8e9d59d299be42b0bca9461457cd1e95dbaad086)"
+    },
+    "manifest-list" : "s3a://lakehouse/lake/warehouse/gold/dicom_par_modalite/metadata/snap-2338065581592740413-1-13794a84-19a0-40c1-a543-20facc8899f4.avro",
+    "schema-id" : 0
+  } ],
+  "statistics" : [ ],
+  "partition-statistics" : [ ],
+  "snapshot-log" : [ {
+    "timestamp-ms" : 1796423744393,
+    "snapshot-id" : 2338065581592740413
+  } ],
+  "metadata-log" : [ ]
+}

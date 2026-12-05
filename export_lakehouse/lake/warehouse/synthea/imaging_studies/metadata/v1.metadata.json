@@ -1,0 +1,118 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "461dec4b-3f4f-4fb1-90e0-4b57738f1d9d",
+  "location" : "s3a://lakehouse/lake/warehouse/synthea/imaging_studies",
+  "last-sequence-number" : 1,
+  "last-updated-ms" : 1796423667778,
+  "last-column-id" : 10,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "Id",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 2,
+      "name" : "DATE",
+      "required" : false,
+      "type" : "timestamptz"
+    }, {
+      "id" : 3,
+      "name" : "PATIENT",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 4,
+      "name" : "ENCOUNTER",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 5,
+      "name" : "BODYSITE_CODE",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 6,
+      "name" : "BODYSITE_DESCRIPTION",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 7,
+      "name" : "MODALITY_CODE",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 8,
+      "name" : "MODALITY_DESCRIPTION",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 9,
+      "name" : "SOP_CODE",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 10,
+      "name" : "SOP_DESCRIPTION",
+      "required" : false,
+      "type" : "string"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ ]
+  } ],
+  "last-partition-id" : 999,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "root",
+    "write.parquet.compression-codec" : "zstd"
+  },
+  "current-snapshot-id" : 3690606572051460121,
+  "refs" : {
+    "main" : {
+      "snapshot-id" : 3690606572051460121,
+      "type" : "branch"
+    }
+  },
+  "snapshots" : [ {
+    "sequence-number" : 1,
+    "snapshot-id" : 3690606572051460121,
+    "timestamp-ms" : 1796423667778,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1796423632995",
+      "added-data-files" : "1",
+      "added-records" : "6262",
+      "added-files-size" : "347448",
+      "changed-partition-count" : "1",
+      "total-records" : "6262",
+      "total-files-size" : "347448",
+      "total-data-files" : "1",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0",
+      "engine-version" : "3.5.3",
+      "app-id" : "local-1796423632995",
+      "engine-name" : "spark",
+      "iceberg-version" : "Apache Iceberg 1.6.1 (commit 8e9d59d299be42b0bca9461457cd1e95dbaad086)"
+    },
+    "manifest-list" : "s3a://lakehouse/lake/warehouse/synthea/imaging_studies/metadata/snap-3690606572051460121-1-b175f0d2-60f4-414b-8f0a-4496d86f47bd.avro",
+    "schema-id" : 0
+  } ],
+  "statistics" : [ ],
+  "partition-statistics" : [ ],
+  "snapshot-log" : [ {
+    "timestamp-ms" : 1796423667778,
+    "snapshot-id" : 3690606572051460121
+  } ],
+  "metadata-log" : [ ]
+}

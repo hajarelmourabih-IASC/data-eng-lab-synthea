@@ -1,0 +1,98 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "8f0704b4-85e3-4b89-a487-c13ae87b598e",
+  "location" : "s3a://lakehouse/lake/warehouse/synthea/immunizations",
+  "last-sequence-number" : 1,
+  "last-updated-ms" : 1796423669532,
+  "last-column-id" : 6,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "DATE",
+      "required" : false,
+      "type" : "timestamptz"
+    }, {
+      "id" : 2,
+      "name" : "PATIENT",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 3,
+      "name" : "ENCOUNTER",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 4,
+      "name" : "CODE",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 5,
+      "name" : "DESCRIPTION",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 6,
+      "name" : "BASE_COST",
+      "required" : false,
+      "type" : "double"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ ]
+  } ],
+  "last-partition-id" : 999,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "root",
+    "write.parquet.compression-codec" : "zstd"
+  },
+  "current-snapshot-id" : 1474709450977727566,
+  "refs" : {
+    "main" : {
+      "snapshot-id" : 1474709450977727566,
+      "type" : "branch"
+    }
+  },
+  "snapshots" : [ {
+    "sequence-number" : 1,
+    "snapshot-id" : 1474709450977727566,
+    "timestamp-ms" : 1796423669532,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1796423632995",
+      "added-data-files" : "2",
+      "added-records" : "35500",
+      "added-files-size" : "988538",
+      "changed-partition-count" : "1",
+      "total-records" : "35500",
+      "total-files-size" : "988538",
+      "total-data-files" : "2",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0",
+      "engine-version" : "3.5.3",
+      "app-id" : "local-1796423632995",
+      "engine-name" : "spark",
+      "iceberg-version" : "Apache Iceberg 1.6.1 (commit 8e9d59d299be42b0bca9461457cd1e95dbaad086)"
+    },
+    "manifest-list" : "s3a://lakehouse/lake/warehouse/synthea/immunizations/metadata/snap-1474709450977727566-1-be3539bb-bc06-42db-a705-5948d74a4310.avro",
+    "schema-id" : 0
+  } ],
+  "statistics" : [ ],
+  "partition-statistics" : [ ],
+  "snapshot-log" : [ {
+    "timestamp-ms" : 1796423669532,
+    "snapshot-id" : 1474709450977727566
+  } ],
+  "metadata-log" : [ ]
+}
