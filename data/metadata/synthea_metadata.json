@@ -1,0 +1,2990 @@
+[
+  {
+    "file": "allergies.csv",
+    "table": "allergies",
+    "format": "csv",
+    "category": "clinical",
+    "path": "C:/Users/ok/Documents/data-eng-lab/datasets/synthea/allergies.csv",
+    "size_bytes": 82680,
+    "modified": "2026-12-01T22:46:42.886930+00:00",
+    "rows": 707,
+    "n_columns": 6,
+    "columns": [
+      {
+        "name": "START",
+        "type": "DATE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "STOP",
+        "type": "DATE",
+        "missing_pct": 90.52
+      },
+      {
+        "name": "PATIENT",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "ENCOUNTER",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "CODE",
+        "type": "BIGINT",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "DESCRIPTION",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": [
+      {
+        "column": "PATIENT",
+        "references": "patients"
+      },
+      {
+        "column": "ENCOUNTER",
+        "references": "encounters"
+      }
+    ]
+  },
+  {
+    "file": "careplans.csv",
+    "table": "careplans",
+    "format": "csv",
+    "category": "clinical",
+    "path": "C:/Users/ok/Documents/data-eng-lab/datasets/synthea/careplans.csv",
+    "size_bytes": 2754272,
+    "modified": "2026-12-01T22:46:42.978383+00:00",
+    "rows": 14115,
+    "n_columns": 9,
+    "columns": [
+      {
+        "name": "Id",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "START",
+        "type": "DATE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "STOP",
+        "type": "DATE",
+        "missing_pct": 52.31
+      },
+      {
+        "name": "PATIENT",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "ENCOUNTER",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "CODE",
+        "type": "BIGINT",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "DESCRIPTION",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "REASONCODE",
+        "type": "BIGINT",
+        "missing_pct": 5.11
+      },
+      {
+        "name": "REASONDESCRIPTION",
+        "type": "VARCHAR",
+        "missing_pct": 5.11
+      }
+    ],
+    "reference_hints": [
+      {
+        "column": "PATIENT",
+        "references": "patients"
+      },
+      {
+        "column": "ENCOUNTER",
+        "references": "encounters"
+      }
+    ]
+  },
+  {
+    "file": "conditions.csv",
+    "table": "conditions",
+    "format": "csv",
+    "category": "clinical",
+    "path": "C:/Users/ok/Documents/data-eng-lab/datasets/synthea/conditions.csv",
+    "size_bytes": 4516389,
+    "modified": "2026-12-01T22:46:43.077470+00:00",
+    "rows": 35874,
+    "n_columns": 6,
+    "columns": [
+      {
+        "name": "START",
+        "type": "DATE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "STOP",
+        "type": "DATE",
+        "missing_pct": 61.35
+      },
+      {
+        "name": "PATIENT",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "ENCOUNTER",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "CODE",
+        "type": "BIGINT",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "DESCRIPTION",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": [
+      {
+        "column": "PATIENT",
+        "references": "patients"
+      },
+      {
+        "column": "ENCOUNTER",
+        "references": "encounters"
+      }
+    ]
+  },
+  {
+    "file": "devices.csv",
+    "table": "devices",
+    "format": "csv",
+    "category": "clinical",
+    "path": "C:/Users/ok/Documents/data-eng-lab/datasets/synthea/devices.csv",
+    "size_bytes": 122185,
+    "modified": "2026-12-01T22:46:43.103027+00:00",
+    "rows": 552,
+    "n_columns": 7,
+    "columns": [
+      {
+        "name": "START",
+        "type": "TIMESTAMP WITH TIME ZONE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "STOP",
+        "type": "VARCHAR",
+        "missing_pct": 100.0
+      },
+      {
+        "name": "PATIENT",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "ENCOUNTER",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "CODE",
+        "type": "BIGINT",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "DESCRIPTION",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "UDI",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": [
+      {
+        "column": "PATIENT",
+        "references": "patients"
+      },
+      {
+        "column": "ENCOUNTER",
+        "references": "encounters"
+      }
+    ]
+  },
+  {
+    "file": "encounters.csv",
+    "table": "encounters",
+    "format": "csv",
+    "category": "clinical",
+    "path": "C:/Users/ok/Documents/data-eng-lab/datasets/synthea/encounters.csv",
+    "size_bytes": 88340892,
+    "modified": "2026-12-01T22:46:44.863793+00:00",
+    "rows": 285339,
+    "n_columns": 15,
+    "columns": [
+      {
+        "name": "Id",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "START",
+        "type": "TIMESTAMP WITH TIME ZONE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "STOP",
+        "type": "TIMESTAMP WITH TIME ZONE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "PATIENT",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "ORGANIZATION",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "PROVIDER",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "PAYER",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "ENCOUNTERCLASS",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "CODE",
+        "type": "BIGINT",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "DESCRIPTION",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "BASE_ENCOUNTER_COST",
+        "type": "DOUBLE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "TOTAL_CLAIM_COST",
+        "type": "DOUBLE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "PAYER_COVERAGE",
+        "type": "DOUBLE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "REASONCODE",
+        "type": "BIGINT",
+        "missing_pct": 74.88
+      },
+      {
+        "name": "REASONDESCRIPTION",
+        "type": "VARCHAR",
+        "missing_pct": 74.88
+      }
+    ],
+    "reference_hints": [
+      {
+        "column": "PATIENT",
+        "references": "patients"
+      },
+      {
+        "column": "ORGANIZATION",
+        "references": "organizations"
+      },
+      {
+        "column": "PROVIDER",
+        "references": "providers"
+      },
+      {
+        "column": "PAYER",
+        "references": "payers"
+      }
+    ]
+  },
+  {
+    "file": "imaging_studies.csv",
+    "table": "imaging_studies",
+    "format": "csv",
+    "category": "clinical",
+    "path": "C:/Users/ok/Documents/data-eng-lab/datasets/synthea/imaging_studies.csv",
+    "size_bytes": 1543427,
+    "modified": "2026-12-01T22:46:44.917754+00:00",
+    "rows": 6262,
+    "n_columns": 10,
+    "columns": [
+      {
+        "name": "Id",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "DATE",
+        "type": "TIMESTAMP WITH TIME ZONE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "PATIENT",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "ENCOUNTER",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "BODYSITE_CODE",
+        "type": "BIGINT",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "BODYSITE_DESCRIPTION",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "MODALITY_CODE",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "MODALITY_DESCRIPTION",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "SOP_CODE",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "SOP_DESCRIPTION",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": [
+      {
+        "column": "PATIENT",
+        "references": "patients"
+      },
+      {
+        "column": "ENCOUNTER",
+        "references": "encounters"
+      }
+    ]
+  },
+  {
+    "file": "immunizations.csv",
+    "table": "immunizations",
+    "format": "csv",
+    "category": "clinical",
+    "path": "C:/Users/ok/Documents/data-eng-lab/datasets/synthea/immunizations.csv",
+    "size_bytes": 5422241,
+    "modified": "2026-12-01T22:46:45.015552+00:00",
+    "rows": 35500,
+    "n_columns": 6,
+    "columns": [
+      {
+        "name": "DATE",
+        "type": "TIMESTAMP WITH TIME ZONE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "PATIENT",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "ENCOUNTER",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "CODE",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "DESCRIPTION",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "BASE_COST",
+        "type": "DOUBLE",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": [
+      {
+        "column": "PATIENT",
+        "references": "patients"
+      },
+      {
+        "column": "ENCOUNTER",
+        "references": "encounters"
+      }
+    ]
+  },
+  {
+    "file": "medications.csv",
+    "table": "medications",
+    "format": "csv",
+    "category": "clinical",
+    "path": "C:/Users/ok/Documents/data-eng-lab/datasets/synthea/medications.csv",
+    "size_bytes": 91120742,
+    "modified": "2026-12-01T22:46:46.737202+00:00",
+    "rows": 371210,
+    "n_columns": 13,
+    "columns": [
+      {
+        "name": "START",
+        "type": "TIMESTAMP WITH TIME ZONE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "STOP",
+        "type": "TIMESTAMP WITH TIME ZONE",
+        "missing_pct": 3.18
+      },
+      {
+        "name": "PATIENT",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "PAYER",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "ENCOUNTER",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "CODE",
+        "type": "BIGINT",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "DESCRIPTION",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "BASE_COST",
+        "type": "DOUBLE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "PAYER_COVERAGE",
+        "type": "DOUBLE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "DISPENSES",
+        "type": "BIGINT",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "TOTALCOST",
+        "type": "DOUBLE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "REASONCODE",
+        "type": "BIGINT",
+        "missing_pct": 22.43
+      },
+      {
+        "name": "REASONDESCRIPTION",
+        "type": "VARCHAR",
+        "missing_pct": 22.43
+      }
+    ],
+    "reference_hints": [
+      {
+        "column": "PATIENT",
+        "references": "patients"
+      },
+      {
+        "column": "PAYER",
+        "references": "payers"
+      },
+      {
+        "column": "ENCOUNTER",
+        "references": "encounters"
+      }
+    ]
+  },
+  {
+    "file": "observations.csv",
+    "table": "observations",
+    "format": "csv",
+    "category": "clinical",
+    "path": "C:/Users/ok/Documents/data-eng-lab/datasets/synthea/observations.csv",
+    "size_bytes": 244260089,
+    "modified": "2026-12-01T22:46:54.265856+00:00",
+    "rows": 1480409,
+    "n_columns": 8,
+    "columns": [
+      {
+        "name": "DATE",
+        "type": "TIMESTAMP WITH TIME ZONE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "PATIENT",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "ENCOUNTER",
+        "type": "VARCHAR",
+        "missing_pct": 4.7
+      },
+      {
+        "name": "CODE",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "DESCRIPTION",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "VALUE",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "UNITS",
+        "type": "VARCHAR",
+        "missing_pct": 3.5
+      },
+      {
+        "name": "TYPE",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": [
+      {
+        "column": "PATIENT",
+        "references": "patients"
+      },
+      {
+        "column": "ENCOUNTER",
+        "references": "encounters"
+      }
+    ]
+  },
+  {
+    "file": "organizations.csv",
+    "table": "organizations",
+    "format": "csv",
+    "category": "clinical",
+    "path": "C:/Users/ok/Documents/data-eng-lab/datasets/synthea/organizations.csv",
+    "size_bytes": 385409,
+    "modified": "2026-12-01T22:46:54.662485+00:00",
+    "rows": 2535,
+    "n_columns": 11,
+    "columns": [
+      {
+        "name": "Id",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "NAME",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "ADDRESS",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "CITY",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "STATE",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "ZIP",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "LAT",
+        "type": "DOUBLE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "LON",
+        "type": "DOUBLE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "PHONE",
+        "type": "VARCHAR",
+        "missing_pct": 15.7
+      },
+      {
+        "name": "REVENUE",
+        "type": "DOUBLE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "UTILIZATION",
+        "type": "BIGINT",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": []
+  },
+  {
+    "file": "patients.csv",
+    "table": "patients",
+    "format": "csv",
+    "category": "clinical",
+    "path": "C:/Users/ok/Documents/data-eng-lab/datasets/synthea/patients.csv",
+    "size_bytes": 1036632,
+    "modified": "2026-12-01T22:46:54.772865+00:00",
+    "rows": 3539,
+    "n_columns": 25,
+    "columns": [
+      {
+        "name": "Id",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "BIRTHDATE",
+        "type": "DATE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "DEATHDATE",
+        "type": "DATE",
+        "missing_pct": 56.51
+      },
+      {
+        "name": "SSN",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "DRIVERS",
+        "type": "VARCHAR",
+        "missing_pct": 1.55
+      },
+      {
+        "name": "PASSPORT",
+        "type": "VARCHAR",
+        "missing_pct": 2.94
+      },
+      {
+        "name": "PREFIX",
+        "type": "VARCHAR",
+        "missing_pct": 1.7
+      },
+      {
+        "name": "FIRST",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "LAST",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "SUFFIX",
+        "type": "VARCHAR",
+        "missing_pct": 98.25
+      },
+      {
+        "name": "MAIDEN",
+        "type": "VARCHAR",
+        "missing_pct": 68.49
+      },
+      {
+        "name": "MARITAL",
+        "type": "VARCHAR",
+        "missing_pct": 8.25
+      },
+      {
+        "name": "RACE",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "ETHNICITY",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "GENDER",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "BIRTHPLACE",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "ADDRESS",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "CITY",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "STATE",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "COUNTY",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "ZIP",
+        "type": "VARCHAR",
+        "missing_pct": 46.91
+      },
+      {
+        "name": "LAT",
+        "type": "DOUBLE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "LON",
+        "type": "DOUBLE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "HEALTHCARE_EXPENSES",
+        "type": "DOUBLE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "HEALTHCARE_COVERAGE",
+        "type": "DOUBLE",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": []
+  },
+  {
+    "file": "payer_transitions.csv",
+    "table": "payer_transitions",
+    "format": "csv",
+    "category": "clinical",
+    "path": "C:/Users/ok/Documents/data-eng-lab/datasets/synthea/payer_transitions.csv",
+    "size_bytes": 1465128,
+    "modified": "2026-12-01T22:46:54.864937+00:00",
+    "rows": 16328,
+    "n_columns": 5,
+    "columns": [
+      {
+        "name": "PATIENT",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "START_YEAR",
+        "type": "BIGINT",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "END_YEAR",
+        "type": "BIGINT",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "PAYER",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "OWNERSHIP",
+        "type": "VARCHAR",
+        "missing_pct": 6.96
+      }
+    ],
+    "reference_hints": [
+      {
+        "column": "PATIENT",
+        "references": "patients"
+      },
+      {
+        "column": "PAYER",
+        "references": "payers"
+      }
+    ]
+  },
+  {
+    "file": "payers.csv",
+    "table": "payers",
+    "format": "csv",
+    "category": "clinical",
+    "path": "C:/Users/ok/Documents/data-eng-lab/datasets/synthea/payers.csv",
+    "size_bytes": 2272,
+    "modified": "2026-12-01T22:46:54.888067+00:00",
+    "rows": 10,
+    "n_columns": 21,
+    "columns": [
+      {
+        "name": "Id",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "NAME",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "ADDRESS",
+        "type": "VARCHAR",
+        "missing_pct": 10.0
+      },
+      {
+        "name": "CITY",
+        "type": "VARCHAR",
+        "missing_pct": 10.0
+      },
+      {
+        "name": "STATE_HEADQUARTERED",
+        "type": "VARCHAR",
+        "missing_pct": 10.0
+      },
+      {
+        "name": "ZIP",
+        "type": "BIGINT",
+        "missing_pct": 10.0
+      },
+      {
+        "name": "PHONE",
+        "type": "VARCHAR",
+        "missing_pct": 10.0
+      },
+      {
+        "name": "AMOUNT_COVERED",
+        "type": "DOUBLE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "AMOUNT_UNCOVERED",
+        "type": "DOUBLE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "REVENUE",
+        "type": "DOUBLE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "COVERED_ENCOUNTERS",
+        "type": "BIGINT",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "UNCOVERED_ENCOUNTERS",
+        "type": "BIGINT",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "COVERED_MEDICATIONS",
+        "type": "BIGINT",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "UNCOVERED_MEDICATIONS",
+        "type": "BIGINT",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "COVERED_PROCEDURES",
+        "type": "BIGINT",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "UNCOVERED_PROCEDURES",
+        "type": "BIGINT",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "COVERED_IMMUNIZATIONS",
+        "type": "BIGINT",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "UNCOVERED_IMMUNIZATIONS",
+        "type": "BIGINT",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "UNIQUE_CUSTOMERS",
+        "type": "BIGINT",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "QOLS_AVG",
+        "type": "DOUBLE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "MEMBER_MONTHS",
+        "type": "BIGINT",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": []
+  },
+  {
+    "file": "procedures.csv",
+    "table": "procedures",
+    "format": "csv",
+    "category": "clinical",
+    "path": "C:/Users/ok/Documents/data-eng-lab/datasets/synthea/procedures.csv",
+    "size_bytes": 21999581,
+    "modified": "2026-12-01T22:46:55.450841+00:00",
+    "rows": 134385,
+    "n_columns": 8,
+    "columns": [
+      {
+        "name": "DATE",
+        "type": "TIMESTAMP WITH TIME ZONE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "PATIENT",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "ENCOUNTER",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "CODE",
+        "type": "BIGINT",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "DESCRIPTION",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "BASE_COST",
+        "type": "DOUBLE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "REASONCODE",
+        "type": "BIGINT",
+        "missing_pct": 53.4
+      },
+      {
+        "name": "REASONDESCRIPTION",
+        "type": "VARCHAR",
+        "missing_pct": 53.4
+      }
+    ],
+    "reference_hints": [
+      {
+        "column": "PATIENT",
+        "references": "patients"
+      },
+      {
+        "column": "ENCOUNTER",
+        "references": "encounters"
+      }
+    ]
+  },
+  {
+    "file": "providers.csv",
+    "table": "providers",
+    "format": "csv",
+    "category": "clinical",
+    "path": "C:/Users/ok/Documents/data-eng-lab/datasets/synthea/providers.csv",
+    "size_bytes": 2490410,
+    "modified": "2026-12-01T22:46:55.639354+00:00",
+    "rows": 13920,
+    "n_columns": 12,
+    "columns": [
+      {
+        "name": "Id",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "ORGANIZATION",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "NAME",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "GENDER",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "SPECIALITY",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "ADDRESS",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "CITY",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "STATE",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "ZIP",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "LAT",
+        "type": "DOUBLE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "LON",
+        "type": "DOUBLE",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "UTILIZATION",
+        "type": "BIGINT",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": [
+      {
+        "column": "ORGANIZATION",
+        "references": "organizations"
+      }
+    ]
+  },
+  {
+    "file": "supplies.csv",
+    "table": "supplies",
+    "format": "csv",
+    "category": "clinical",
+    "path": "C:/Users/ok/Documents/data-eng-lab/datasets/synthea/supplies.csv",
+    "size_bytes": 49,
+    "modified": "2026-12-01T22:46:55.663478+00:00",
+    "rows": 0,
+    "n_columns": 6,
+    "columns": [
+      {
+        "name": "DATE",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "PATIENT",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "ENCOUNTER",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "CODE",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "DESCRIPTION",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "QUANTITY",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": [
+      {
+        "column": "PATIENT",
+        "references": "patients"
+      },
+      {
+        "column": "ENCOUNTER",
+        "references": "encounters"
+      }
+    ]
+  },
+  {
+    "file": "dna",
+    "table": "dna",
+    "format": "dna-csv",
+    "category": "genomic",
+    "path": "s3://landing/synthea/dna/",
+    "size_bytes": 20870928,
+    "n_files": 889,
+    "modified": "2026-12-01T16:04:27.718000+00:00",
+    "rows": 286258,
+    "n_columns": 11,
+    "columns": [
+      {
+        "name": "INDEX",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "INDEX_PREFIX",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "CHROMOSOME",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "LOCATION",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "STRAND",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "ANCESTRAL_ALLELE",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "VARIANT_ALLELE_LIST",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "GENE",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "CLINICAL_SIGNIFICANCE",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "ALLELE",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "VARIANT",
+        "type": "VARCHAR",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": []
+  },
+  {
+    "file": "fhir/AllergyIntolerance",
+    "table": "fhir_allergyintolerance",
+    "format": "fhir",
+    "category": "clinical",
+    "path": "s3://landing/synthea/fhir/",
+    "size_bytes": 215911014,
+    "n_files": 60,
+    "modified": "2026-12-01T15:36:55.836000+00:00",
+    "rows": 5,
+    "n_columns": 11,
+    "columns": [
+      {
+        "name": "category",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "clinicalStatus",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "code",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "criticality",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "id",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "meta",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "patient",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "recordedDate",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "resourceType",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "type",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "verificationStatus",
+        "type": "json",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": [
+      {
+        "column": "patient",
+        "references": "patients"
+      }
+    ],
+    "sampled_files": 60,
+    "total_files": 60
+  },
+  {
+    "file": "fhir/CarePlan",
+    "table": "fhir_careplan",
+    "format": "fhir",
+    "category": "clinical",
+    "path": "s3://landing/synthea/fhir/",
+    "size_bytes": 215911014,
+    "n_files": 60,
+    "modified": "2026-12-01T15:36:55.836000+00:00",
+    "rows": 283,
+    "n_columns": 13,
+    "columns": [
+      {
+        "name": "activity",
+        "type": "json",
+        "missing_pct": 0.35
+      },
+      {
+        "name": "addresses",
+        "type": "json",
+        "missing_pct": 15.19
+      },
+      {
+        "name": "careTeam",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "category",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "encounter",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "id",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "intent",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "meta",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "period",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "resourceType",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "status",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "subject",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "text",
+        "type": "json",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": [
+      {
+        "column": "subject",
+        "references": "patients"
+      },
+      {
+        "column": "encounter",
+        "references": "encounters"
+      }
+    ],
+    "sampled_files": 60,
+    "total_files": 60
+  },
+  {
+    "file": "fhir/CareTeam",
+    "table": "fhir_careteam",
+    "format": "fhir",
+    "category": "clinical",
+    "path": "s3://landing/synthea/fhir/",
+    "size_bytes": 215911014,
+    "n_files": 60,
+    "modified": "2026-12-01T15:36:55.836000+00:00",
+    "rows": 283,
+    "n_columns": 10,
+    "columns": [
+      {
+        "name": "encounter",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "id",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "managingOrganization",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "meta",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "participant",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "period",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "reasonCode",
+        "type": "json",
+        "missing_pct": 4.59
+      },
+      {
+        "name": "resourceType",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "status",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "subject",
+        "type": "json",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": [
+      {
+        "column": "subject",
+        "references": "patients"
+      },
+      {
+        "column": "encounter",
+        "references": "encounters"
+      }
+    ],
+    "sampled_files": 60,
+    "total_files": 60
+  },
+  {
+    "file": "fhir/Claim",
+    "table": "fhir_claim",
+    "format": "fhir",
+    "category": "clinical",
+    "path": "s3://landing/synthea/fhir/",
+    "size_bytes": 215911014,
+    "n_files": 60,
+    "modified": "2026-12-01T15:36:55.836000+00:00",
+    "rows": 15739,
+    "n_columns": 18,
+    "columns": [
+      {
+        "name": "billablePeriod",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "created",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "diagnosis",
+        "type": "json",
+        "missing_pct": 96.12
+      },
+      {
+        "name": "facility",
+        "type": "json",
+        "missing_pct": 56.21
+      },
+      {
+        "name": "id",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "insurance",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "item",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "patient",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "prescription",
+        "type": "json",
+        "missing_pct": 43.79
+      },
+      {
+        "name": "priority",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "procedure",
+        "type": "json",
+        "missing_pct": 85.49
+      },
+      {
+        "name": "provider",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "resourceType",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "status",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "supportingInfo",
+        "type": "json",
+        "missing_pct": 96.79
+      },
+      {
+        "name": "total",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "type",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "use",
+        "type": "json",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": [
+      {
+        "column": "patient",
+        "references": "patients"
+      }
+    ],
+    "sampled_files": 60,
+    "total_files": 60
+  },
+  {
+    "file": "fhir/Condition",
+    "table": "fhir_condition",
+    "format": "fhir",
+    "category": "clinical",
+    "path": "s3://landing/synthea/fhir/",
+    "size_bytes": 215911014,
+    "n_files": 60,
+    "modified": "2026-12-01T15:36:55.836000+00:00",
+    "rows": 747,
+    "n_columns": 12,
+    "columns": [
+      {
+        "name": "abatementDateTime",
+        "type": "json",
+        "missing_pct": 68.54
+      },
+      {
+        "name": "category",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "clinicalStatus",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "code",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "encounter",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "id",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "meta",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "onsetDateTime",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "recordedDate",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "resourceType",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "subject",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "verificationStatus",
+        "type": "json",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": [
+      {
+        "column": "subject",
+        "references": "patients"
+      },
+      {
+        "column": "encounter",
+        "references": "encounters"
+      }
+    ],
+    "sampled_files": 60,
+    "total_files": 60
+  },
+  {
+    "file": "fhir/Device",
+    "table": "fhir_device",
+    "format": "fhir",
+    "category": "clinical",
+    "path": "s3://landing/synthea/fhir/",
+    "size_bytes": 215911014,
+    "n_files": 60,
+    "modified": "2026-12-01T15:36:55.836000+00:00",
+    "rows": 16,
+    "n_columns": 13,
+    "columns": [
+      {
+        "name": "deviceName",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "distinctIdentifier",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "expirationDate",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "id",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "lotNumber",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "manufactureDate",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "meta",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "patient",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "resourceType",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "serialNumber",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "status",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "type",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "udiCarrier",
+        "type": "json",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": [
+      {
+        "column": "patient",
+        "references": "patients"
+      }
+    ],
+    "sampled_files": 60,
+    "total_files": 60
+  },
+  {
+    "file": "fhir/DiagnosticReport",
+    "table": "fhir_diagnosticreport",
+    "format": "fhir",
+    "category": "clinical",
+    "path": "s3://landing/synthea/fhir/",
+    "size_bytes": 215911014,
+    "n_files": 60,
+    "modified": "2026-12-01T15:36:55.836000+00:00",
+    "rows": 9493,
+    "n_columns": 13,
+    "columns": [
+      {
+        "name": "category",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "code",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "effectiveDateTime",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "encounter",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "id",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "issued",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "meta",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "performer",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "presentedForm",
+        "type": "json",
+        "missing_pct": 27.23
+      },
+      {
+        "name": "resourceType",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "result",
+        "type": "json",
+        "missing_pct": 72.62
+      },
+      {
+        "name": "status",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "subject",
+        "type": "json",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": [
+      {
+        "column": "subject",
+        "references": "patients"
+      },
+      {
+        "column": "encounter",
+        "references": "encounters"
+      }
+    ],
+    "sampled_files": 60,
+    "total_files": 60
+  },
+  {
+    "file": "fhir/DocumentReference",
+    "table": "fhir_documentreference",
+    "format": "fhir",
+    "category": "clinical",
+    "path": "s3://landing/synthea/fhir/",
+    "size_bytes": 215911014,
+    "n_files": 60,
+    "modified": "2026-12-01T15:36:55.836000+00:00",
+    "rows": 6892,
+    "n_columns": 13,
+    "columns": [
+      {
+        "name": "author",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "category",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "content",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "context",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "custodian",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "date",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "id",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "identifier",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "meta",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "resourceType",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "status",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "subject",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "type",
+        "type": "json",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": [
+      {
+        "column": "subject",
+        "references": "patients"
+      }
+    ],
+    "sampled_files": 60,
+    "total_files": 60
+  },
+  {
+    "file": "fhir/Encounter",
+    "table": "fhir_encounter",
+    "format": "fhir",
+    "category": "clinical",
+    "path": "s3://landing/synthea/fhir/",
+    "size_bytes": 215911014,
+    "n_files": 60,
+    "modified": "2026-12-01T15:36:55.836000+00:00",
+    "rows": 6892,
+    "n_columns": 14,
+    "columns": [
+      {
+        "name": "class",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "hospitalization",
+        "type": "json",
+        "missing_pct": 99.8
+      },
+      {
+        "name": "id",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "identifier",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "location",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "meta",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "participant",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "period",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "reasonCode",
+        "type": "json",
+        "missing_pct": 76.03
+      },
+      {
+        "name": "resourceType",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "serviceProvider",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "status",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "subject",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "type",
+        "type": "json",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": [],
+    "sampled_files": 60,
+    "total_files": 60
+  },
+  {
+    "file": "fhir/ExplanationOfBenefit",
+    "table": "fhir_explanationofbenefit",
+    "format": "fhir",
+    "category": "clinical",
+    "path": "s3://landing/synthea/fhir/",
+    "size_bytes": 215911014,
+    "n_files": 60,
+    "modified": "2026-12-01T15:36:55.836000+00:00",
+    "rows": 6892,
+    "n_columns": 22,
+    "columns": [
+      {
+        "name": "billablePeriod",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "careTeam",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "claim",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "contained",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "created",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "diagnosis",
+        "type": "json",
+        "missing_pct": 91.15
+      },
+      {
+        "name": "facility",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "id",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "identifier",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "insurance",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "insurer",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "item",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "outcome",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "patient",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "payment",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "provider",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "referral",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "resourceType",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "status",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "total",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "type",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "use",
+        "type": "json",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": [
+      {
+        "column": "patient",
+        "references": "patients"
+      }
+    ],
+    "sampled_files": 60,
+    "total_files": 60
+  },
+  {
+    "file": "fhir/ImagingStudy",
+    "table": "fhir_imagingstudy",
+    "format": "fhir",
+    "category": "clinical",
+    "path": "s3://landing/synthea/fhir/",
+    "size_bytes": 215911014,
+    "n_files": 60,
+    "modified": "2026-12-01T15:36:55.836000+00:00",
+    "rows": 147,
+    "n_columns": 11,
+    "columns": [
+      {
+        "name": "encounter",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "id",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "identifier",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "location",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "numberOfInstances",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "numberOfSeries",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "resourceType",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "series",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "started",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "status",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "subject",
+        "type": "json",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": [
+      {
+        "column": "subject",
+        "references": "patients"
+      },
+      {
+        "column": "encounter",
+        "references": "encounters"
+      }
+    ],
+    "sampled_files": 60,
+    "total_files": 60
+  },
+  {
+    "file": "fhir/Immunization",
+    "table": "fhir_immunization",
+    "format": "fhir",
+    "category": "clinical",
+    "path": "s3://landing/synthea/fhir/",
+    "size_bytes": 215911014,
+    "n_files": 60,
+    "modified": "2026-12-01T15:36:55.836000+00:00",
+    "rows": 550,
+    "n_columns": 10,
+    "columns": [
+      {
+        "name": "encounter",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "id",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "location",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "meta",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "occurrenceDateTime",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "patient",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "primarySource",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "resourceType",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "status",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "vaccineCode",
+        "type": "json",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": [
+      {
+        "column": "patient",
+        "references": "patients"
+      },
+      {
+        "column": "encounter",
+        "references": "encounters"
+      }
+    ],
+    "sampled_files": 60,
+    "total_files": 60
+  },
+  {
+    "file": "fhir/Media",
+    "table": "fhir_media",
+    "format": "fhir",
+    "category": "clinical",
+    "path": "s3://landing/synthea/fhir/",
+    "size_bytes": 215911014,
+    "n_files": 60,
+    "modified": "2026-12-01T15:36:55.836000+00:00",
+    "rows": 46,
+    "n_columns": 10,
+    "columns": [
+      {
+        "name": "content",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "encounter",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "height",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "id",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "reasonCode",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "resourceType",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "status",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "subject",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "type",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "width",
+        "type": "json",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": [
+      {
+        "column": "subject",
+        "references": "patients"
+      },
+      {
+        "column": "encounter",
+        "references": "encounters"
+      }
+    ],
+    "sampled_files": 60,
+    "total_files": 60
+  },
+  {
+    "file": "fhir/Medication",
+    "table": "fhir_medication",
+    "format": "fhir",
+    "category": "clinical",
+    "path": "s3://landing/synthea/fhir/",
+    "size_bytes": 215911014,
+    "n_files": 60,
+    "modified": "2026-12-01T15:36:55.836000+00:00",
+    "rows": 36,
+    "n_columns": 5,
+    "columns": [
+      {
+        "name": "code",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "id",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "meta",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "resourceType",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "status",
+        "type": "json",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": [],
+    "sampled_files": 60,
+    "total_files": 60
+  },
+  {
+    "file": "fhir/MedicationAdministration",
+    "table": "fhir_medicationadministration",
+    "format": "fhir",
+    "category": "clinical",
+    "path": "s3://landing/synthea/fhir/",
+    "size_bytes": 215911014,
+    "n_files": 60,
+    "modified": "2026-12-01T15:36:55.836000+00:00",
+    "rows": 36,
+    "n_columns": 8,
+    "columns": [
+      {
+        "name": "context",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "effectiveDateTime",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "id",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "medicationCodeableConcept",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "reasonReference",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "resourceType",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "status",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "subject",
+        "type": "json",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": [
+      {
+        "column": "subject",
+        "references": "patients"
+      }
+    ],
+    "sampled_files": 60,
+    "total_files": 60
+  },
+  {
+    "file": "fhir/MedicationRequest",
+    "table": "fhir_medicationrequest",
+    "format": "fhir",
+    "category": "clinical",
+    "path": "s3://landing/synthea/fhir/",
+    "size_bytes": 215911014,
+    "n_files": 60,
+    "modified": "2026-12-01T15:36:55.836000+00:00",
+    "rows": 8847,
+    "n_columns": 13,
+    "columns": [
+      {
+        "name": "authoredOn",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "dosageInstruction",
+        "type": "json",
+        "missing_pct": 60.28
+      },
+      {
+        "name": "encounter",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "id",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "intent",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "medicationCodeableConcept",
+        "type": "json",
+        "missing_pct": 0.41
+      },
+      {
+        "name": "medicationReference",
+        "type": "json",
+        "missing_pct": 99.59
+      },
+      {
+        "name": "meta",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "reasonReference",
+        "type": "json",
+        "missing_pct": 28.83
+      },
+      {
+        "name": "requester",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "resourceType",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "status",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "subject",
+        "type": "json",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": [
+      {
+        "column": "subject",
+        "references": "patients"
+      },
+      {
+        "column": "encounter",
+        "references": "encounters"
+      }
+    ],
+    "sampled_files": 60,
+    "total_files": 60
+  },
+  {
+    "file": "fhir/Observation",
+    "table": "fhir_observation",
+    "format": "fhir",
+    "category": "clinical",
+    "path": "s3://landing/synthea/fhir/",
+    "size_bytes": 215911014,
+    "n_files": 60,
+    "modified": "2026-12-01T15:36:55.836000+00:00",
+    "rows": 32017,
+    "n_columns": 14,
+    "columns": [
+      {
+        "name": "category",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "code",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "component",
+        "type": "json",
+        "missing_pct": 96.39
+      },
+      {
+        "name": "effectiveDateTime",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "encounter",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "id",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "issued",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "meta",
+        "type": "json",
+        "missing_pct": 18.09
+      },
+      {
+        "name": "resourceType",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "status",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "subject",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "valueCodeableConcept",
+        "type": "json",
+        "missing_pct": 92.59
+      },
+      {
+        "name": "valueQuantity",
+        "type": "json",
+        "missing_pct": 12.75
+      },
+      {
+        "name": "valueSampledData",
+        "type": "json",
+        "missing_pct": 99.86
+      }
+    ],
+    "reference_hints": [
+      {
+        "column": "subject",
+        "references": "patients"
+      },
+      {
+        "column": "encounter",
+        "references": "encounters"
+      }
+    ],
+    "sampled_files": 60,
+    "total_files": 60
+  },
+  {
+    "file": "fhir/Patient",
+    "table": "fhir_patient",
+    "format": "fhir",
+    "category": "clinical",
+    "path": "s3://landing/synthea/fhir/",
+    "size_bytes": 215911014,
+    "n_files": 60,
+    "modified": "2026-12-01T15:36:55.836000+00:00",
+    "rows": 60,
+    "n_columns": 16,
+    "columns": [
+      {
+        "name": "address",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "birthDate",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "communication",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "deceasedDateTime",
+        "type": "json",
+        "missing_pct": 41.67
+      },
+      {
+        "name": "extension",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "gender",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "id",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "identifier",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "maritalStatus",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "meta",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "multipleBirthBoolean",
+        "type": "json",
+        "missing_pct": 1.67
+      },
+      {
+        "name": "multipleBirthInteger",
+        "type": "json",
+        "missing_pct": 98.33
+      },
+      {
+        "name": "name",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "resourceType",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "telecom",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "text",
+        "type": "json",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": [],
+    "sampled_files": 60,
+    "total_files": 60
+  },
+  {
+    "file": "fhir/Procedure",
+    "table": "fhir_procedure",
+    "format": "fhir",
+    "category": "clinical",
+    "path": "s3://landing/synthea/fhir/",
+    "size_bytes": 215911014,
+    "n_files": 60,
+    "modified": "2026-12-01T15:36:55.836000+00:00",
+    "rows": 3053,
+    "n_columns": 10,
+    "columns": [
+      {
+        "name": "code",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "encounter",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "id",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "location",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "meta",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "performedPeriod",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "reasonReference",
+        "type": "json",
+        "missing_pct": 69.21
+      },
+      {
+        "name": "resourceType",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "status",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "subject",
+        "type": "json",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": [
+      {
+        "column": "subject",
+        "references": "patients"
+      },
+      {
+        "column": "encounter",
+        "references": "encounters"
+      }
+    ],
+    "sampled_files": 60,
+    "total_files": 60
+  },
+  {
+    "file": "fhir/Provenance",
+    "table": "fhir_provenance",
+    "format": "fhir",
+    "category": "clinical",
+    "path": "s3://landing/synthea/fhir/",
+    "size_bytes": 215911014,
+    "n_files": 60,
+    "modified": "2026-12-01T15:36:55.836000+00:00",
+    "rows": 60,
+    "n_columns": 6,
+    "columns": [
+      {
+        "name": "agent",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "id",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "meta",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "recorded",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "resourceType",
+        "type": "json",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "target",
+        "type": "json",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": [],
+    "sampled_files": 60,
+    "total_files": 60
+  },
+  {
+    "file": "dicom",
+    "table": "dicom",
+    "format": "dicom",
+    "category": "imaging",
+    "path": "s3://landing/synthea/dicom/",
+    "size_bytes": 335750050,
+    "n_files": 10,
+    "modified": "2026-12-01T15:41:05.919000+00:00",
+    "rows": 10,
+    "n_columns": 8,
+    "columns": [
+      {
+        "name": "Modality",
+        "type": "dicom-tag",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "Rows",
+        "type": "dicom-tag",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "Columns",
+        "type": "dicom-tag",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "BitsAllocated",
+        "type": "dicom-tag",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "BodyPartExamined",
+        "type": "dicom-tag",
+        "missing_pct": 100.0
+      },
+      {
+        "name": "StudyDescription",
+        "type": "dicom-tag",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "SeriesDescription",
+        "type": "dicom-tag",
+        "missing_pct": 0.0
+      },
+      {
+        "name": "Manufacturer",
+        "type": "dicom-tag",
+        "missing_pct": 0.0
+      }
+    ],
+    "reference_hints": [],
+    "modalities": {
+      "OT": 10
+    },
+    "header_read_errors": 0
+  }
+]

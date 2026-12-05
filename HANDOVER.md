@@ -1,0 +1,47 @@
+# Projet : modele d'annotation intelligent oriente graphe pour Data Lakehouse
+
+## Ce qui est fait
+- Lakehouse : donnees Synthea (CSV, DNA, FHIR, DICOM) dans MinIO (bucket landing) ; tables Iceberg
+  Silver et Gold dans MinIO (bucket lakehouse). Comptages Bronze = Silver verifies : 0 ecart sur 19 controles.
+- Catalogue de metadonnees : data/metadata/synthea_metadata.json (38 jeux de donnees).
+- Graphe Neo4j : 710 noeuds, 1 004 relations, dont 45 relations decouvertes par comparaison de valeurs.
+- Qualite : valeurs manquantes, dates incoherentes, doublons DNA.
+- Annotation LLM : llama3.2 (Ollama, local) sur les 38 jeux, a partir des seuls noms de colonnes.
+
+## Ce qui reste pour la partie LLM
+1. Relire les 38 descriptions et noter oui/non (colonne "correct" de annotations_llm.csv).
+   Resultat attendu : nombre de oui sur 38.
+2. Faire valider par l'encadrant la reference des colonnes sensibles de patients.csv (20 colonnes :
+   SSN, DRIVERS, PASSPORT, FIRST, LAST, MAIDEN, ADDRESS, BIRTHDATE, CITY, STATE, COUNTY, ZIP, LAT, LON,
+   BIRTHPLACE, RACE, ETHNICITY, GENDER, MARITAL, DEATHDATE).
+3. Resultats obtenus sur patients.csv avec cette reference : regle par liste de noms = precision 100 %,
+   rappel 40 % ; LLM = precision 89 %, rappel 80 %. A recalculer si la reference change.
+4. Biais mesure : le modele recopie la forme de l'exemple du prompt.
+   Exemple medical : 20 descriptions sur 38 contiennent "consultation".
+   Exemple boutique : la quasi-totalite commence par "Catalogue des".
+   Pistes : imposer un schema JSON a Ollama au lieu d'un exemple, ou essayer un autre modele.
+5. Ecrire le paragraphe d'evaluation du rapport, avec les limites.
+
+## Donnees d'annotation
+- Dans Neo4j : proprietes llm_description, llm_keywords, llm_sensitive (et _v1 / _v2 si sauvegardees).
+- Hors Neo4j : data/graph_full.json (graphe complet), annotations_llm.csv (derniere serie, exemple boutique).
+
+## Recreer le projet chez toi
+1. Installer Docker Desktop, Neo4j Desktop (instance vide) et Ollama, puis : ollama pull llama3.2
+2. Graphe complet (suffit pour la partie LLM) :
+       export NEO4J_PASSWORD='...'
+       uv run --no-project --with neo4j python scripts/import_graph_full.py
+   Doit afficher 710 noeuds et 1004 relations.
+3. Annotation :
+       OPENBLAS_NUM_THREADS=1 PYTHONIOENCODING=utf-8 uv run --no-project --with neo4j python scripts/annoter_llm.py
+4. Lakehouse (optionnel, 66 Mo) : MinIO avec un bucket "lakehouse", puis
+       uv run --no-project --with boto3 python scripts/lakehouse_io.py import
+   Les metadonnees Iceberg contiennent le chemin s3a://lakehouse/lake/warehouse : garder ce nom de bucket.
+5. Donnees brutes (optionnel, ~1 Go) : non incluses. Source : bucket public AWS synthea-open-data,
+   via scripts/transfer_synthea_to_minio.py.
+
+## Pieges rencontres
+- Ollama manquait de memoire : contexte limite a 1024 (num_ctx) dans annoter_llm.py.
+- Sans exemple de JSON dans le prompt, llama3.2 repond {}.
+- Disque presque plein : verifier l'espace avant Spark ou Ollama.
+- Ne jamais partager infra/.env (cles MinIO) ni le mot de passe Neo4j.
