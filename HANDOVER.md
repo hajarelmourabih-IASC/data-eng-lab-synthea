@@ -63,3 +63,12 @@
 4. Graphe : scripts/import_graph_full.py (710 noeuds, 1004 relations), ou refaire la chaine
    graphe_final.py puis pipeline_graphe.py puis charger_doublons.py.
 5. LLM : ollama pull llama3.2, puis scripts/annoter_llm.py.
+
+## Mise a jour : evaluation de l'annotation LLM
+- Feuille de notation : annotations_eval.csv (colonnes v1_correct et v2_correct : oui / partiel / non).
+  Les notes sont un BROUILLON a relire (surtout les lignes "partiel" et "non").
+- Scripts : scripts/evaluer_llm.py (export puis score), scripts/appliquer_notes.py (pre-remplissage).
+- Resultats du brouillon : v1 (exemple medical) = 29 oui, 8 partiel, 1 non ; v2 (exemple boutique) = 29 oui, 9 partiel, 0 non.
+- Biais de formulation : 'consultation' dans 20/38 descriptions (v1) ; 32/38 descriptions commencent par 'Catalogue' (v2).
+- Reste a faire : relire les notes, faire valider la reference de colonnes sensibles par l'encadrant,
+  idealement faire noter les 38 lignes par une 2e personne et calculer l'accord.
