@@ -1,0 +1,39 @@
+jeu;colonnes;description;note
+allergies.csv;START, STOP, PATIENT, ENCOUNTER, CODE, DESCRIPTION;Données de allergies synthétiques;oui
+careplans.csv;Id, START, STOP, PATIENT, ENCOUNTER, CODE, DESCRIPTION, REASONCODE, REASONDESCRIPTION;Catalogue des plans de soins pour les patients hospitalisés.;partiel
+conditions.csv;START, STOP, PATIENT, ENCOUNTER, CODE, DESCRIPTION;Donnees de sante synthetiques pour un data lakehouse.;partiel
+devices.csv;START, STOP, PATIENT, ENCOUNTER, CODE, DESCRIPTION, UDI;Donnees de devices synthetiques pour un data lakehouse de donnees de sante.;oui
+dicom;Modality, Rows, Columns, BitsAllocated, BodyPartExamined, StudyDescription, SeriesDescription, Manufacturer;Catalogue des données de sante synthetiques en format DICOM.;oui
+dna;INDEX, INDEX_PREFIX, CHROMOSOME, LOCATION, STRAND, ANCESTRAL_ALLELE, VARIANT_ALLELE_LIST, GENE, CLINICAL_SIGNIFICANCE, ALLELE, VARIANT;Catalogue des données de DNA synthétiques.;oui
+encounters.csv;Id, START, STOP, PATIENT, ORGANIZATION, PROVIDER, PAYER, ENCOUNTERCLASS, CODE, DESCRIPTION, BASE_ENCOUNTER_COST, TOTAL_CLAIM_COST, PAYER_COVERAGE, REASONCODE, REASONDESCRIPTION;Catalogue des données d'encounters de santé synthétiques.;oui
+fhir/AllergyIntolerance;category, clinicalStatus, code, criticality, id, meta, patient, recordedDate, resourceType, type, verificationStatus;Catalogue des allergies et intolérances médicales;oui
+fhir/CarePlan;activity, addresses, careTeam, category, encounter, id, intent, meta, period, resourceType, status, subject, text;Catalogue des plans de soins FHIR/CarePlan.;oui
+fhir/CareTeam;encounter, id, managingOrganization, meta, participant, period, reasonCode, resourceType, status, subject;Catalogue des équipes de soins pour les patients synthétiques.;oui
+fhir/Claim;billablePeriod, created, diagnosis, facility, id, insurance, item, patient, prescription, priority, procedure, provider, resourceType, status, supportingInfo ...;Catalogue des dossiers de facturation FHIR/Claim.;oui
+fhir/Condition;abatementDateTime, category, clinicalStatus, code, encounter, id, meta, onsetDateTime, recordedDate, resourceType, subject, verificationStatus;Catalogue des conditions médicales synthétiques.;oui
+fhir/Device;deviceName, distinctIdentifier, expirationDate, id, lotNumber, manufactureDate, meta, patient, resourceType, serialNumber, status, type, udiCarrier;Catalogue des appareils de santé synthétiques.;oui
+fhir/DiagnosticReport;category, code, effectiveDateTime, encounter, id, issued, meta, performer, presentedForm, resourceType, result, status, subject;Catalogue des diagnostic de santé synthétiques.;partiel
+fhir/DocumentReference;author, category, content, context, custodian, date, id, identifier, meta, resourceType, status, subject, type;Catalogue des documents de santé synthétiques.;oui
+fhir/Encounter;class, hospitalization, id, identifier, location, meta, participant, period, reasonCode, resourceType, serviceProvider, status, subject, type;Catalogue des données de FHIR/Encounter;partiel
+fhir/ExplanationOfBenefit;billablePeriod, careTeam, claim, contained, created, diagnosis, facility, id, identifier, insurance, insurer, item, outcome, patient, payment ...;Catalogue des explications d'avantages de soins FHIR.;oui
+fhir/ImagingStudy;encounter, id, identifier, location, numberOfInstances, numberOfSeries, resourceType, series, started, status, subject;Catalogue des études d'imagerie médicale.;oui
+fhir/Immunization;encounter, id, location, meta, occurrenceDateTime, patient, primarySource, resourceType, status, vaccineCode;Catalogue des vaccinations synthétiques pour un data lakehouse de données de santé.;oui
+fhir/Media;content, encounter, height, id, reasonCode, resourceType, status, subject, type, width;Catalogue des données de santé synthétiques stockées dans un data lakehouse.;partiel
+fhir/Medication;code, id, meta, resourceType, status;Catalogue des médicaments prescrits par un système de santé.;partiel
+fhir/MedicationAdministration;context, effectiveDateTime, id, medicationCodeableConcept, reasonReference, resourceType, status, subject;Catalogue des administrations de médicaments synthétiques.;oui
+fhir/MedicationRequest;authoredOn, dosageInstruction, encounter, id, intent, medicationCodeableConcept, medicationReference, meta, reasonReference, requester, resourceType, status, subject;Catalogue des médications prescrites pour des patients synthétiques.;oui
+fhir/Observation;category, code, component, effectiveDateTime, encounter, id, issued, meta, resourceType, status, subject, valueCodeableConcept, valueQuantity, valueSampledData;Catalogue des observations de santé synthétiques.;oui
+fhir/Patient;address, birthDate, communication, deceasedDateTime, extension, gender, id, identifier, maritalStatus, meta, multipleBirthBoolean, multipleBirthInteger, name, resourceType, telecom ...;Catalogue des informations de santé d'un patient synthétique.;oui
+fhir/Procedure;code, encounter, id, location, meta, performedPeriod, reasonReference, resourceType, status, subject;Catalogue des procédures médicales enregistrées dans un data lakehouse de données de santé synthétiques.;oui
+fhir/Provenance;agent, id, meta, recorded, resourceType, target;Catalogue des provenances de données FHIR/Provenance.;oui
+imaging_studies.csv;Id, DATE, PATIENT, ENCOUNTER, BODYSITE_CODE, BODYSITE_DESCRIPTION, MODALITY_CODE, MODALITY_DESCRIPTION, SOP_CODE, SOP_DESCRIPTION;Catalogue des études d'imagerie médicale.;oui
+immunizations.csv;DATE, PATIENT, ENCOUNTER, CODE, DESCRIPTION, BASE_COST;Donnees d'immunisations synthetiques.;oui
+medications.csv;START, STOP, PATIENT, PAYER, ENCOUNTER, CODE, DESCRIPTION, BASE_COST, PAYER_COVERAGE, DISPENSES, TOTALCOST, REASONCODE, REASONDESCRIPTION;Catalogue des médicaments dispensés à des patients;oui
+observations.csv;DATE, PATIENT, ENCOUNTER, CODE, DESCRIPTION, VALUE, UNITS, TYPE;Donnees de sante synthetiques pour un data lakehouse;partiel
+organizations.csv;Id, NAME, ADDRESS, CITY, STATE, ZIP, LAT, LON, PHONE, REVENUE, UTILIZATION;Catalogue des organisations de santé synthétiques.;oui
+patients.csv;Id, BIRTHDATE, DEATHDATE, SSN, DRIVERS, PASSPORT, PREFIX, FIRST, LAST, SUFFIX, MAIDEN, MARITAL, RACE, ETHNICITY, GENDER ...;Catalogue des données patients synthétiques.;oui
+payer_transitions.csv;PATIENT, START_YEAR, END_YEAR, PAYER, OWNERSHIP;Catalogue des transitions de paiement pour les patients.;partiel
+payers.csv;Id, NAME, ADDRESS, CITY, STATE_HEADQUARTERED, ZIP, PHONE, AMOUNT_COVERED, AMOUNT_UNCOVERED, REVENUE, COVERED_ENCOUNTERS, UNCOVERED_ENCOUNTERS, COVERED_MEDICATIONS, UNCOVERED_MEDICATIONS, COVERED_PROCEDURES ...;Catalogue des informations sur les payeurs de santé.;oui
+procedures.csv;DATE, PATIENT, ENCOUNTER, CODE, DESCRIPTION, BASE_COST, REASONCODE, REASONDESCRIPTION;Catalogue des procédures médicales;oui
+providers.csv;Id, ORGANIZATION, NAME, GENDER, SPECIALITY, ADDRESS, CITY, STATE, ZIP, LAT, LON, UTILIZATION;Catalogue des fournisseurs de services de santé.;oui
+supplies.csv;DATE, PATIENT, ENCOUNTER, CODE, DESCRIPTION, QUANTITY;Données de produits de santé synthétiques;partiel

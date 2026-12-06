@@ -1,0 +1,4 @@
+﻿jeu;domaine;concepts;domaine_correct (oui/non);concepts_corrects (oui/partiel/non)
+allergies.csv;clinique;;;
+careplans.csv;;;;
+conditions.csv;;rencontre;;
