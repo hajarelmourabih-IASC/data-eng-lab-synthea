@@ -37,8 +37,10 @@ def ask(prompt):
 QUERY = """
 MATCH (t:LHTable)-[:HAS_COLUMN]->(c:LHLakeColumn)
 WHERE c.llm_description IS NULL
+MATCH (t)-[:HAS_COLUMN]->(o:LHLakeColumn)
+WITH t, c, collect(o.name) AS voisines
 RETURN elementId(c) AS id, t.name AS tbl, t.layer AS layer, t.rows AS rows,
-       t.llm_description AS tdesc, c.name AS col, c.type AS typ
+       voisines, c.name AS col, c.type AS typ
 ORDER BY layer DESC, tbl, col LIMIT $n
 """
 
@@ -50,13 +52,13 @@ with driver.session() as s, open(CSV_OUT, "a", newline="", encoding="utf-8-sig")
                     "sensible", "correct (oui/partiel/non)"])
     rows = s.run(QUERY, n=LIMIT).data()
     for i, r in enumerate(rows, 1):
-        tdesc = (r["tdesc"] or "")[:200]  # on tronque : le contexte du modele est petit
+        voisines = ", ".join(v for v in r["voisines"][:20] if v != r["col"])
         prompt = f"""Tu documentes un data lakehouse de donnees de sante synthetiques.
 Table: {r['tbl']} (couche {r['layer']}, {r['rows']} lignes)
-Description de la table: {tdesc}
-Colonne: {r['col']}
+Autres colonnes de la table: {voisines}
+COLONNE A DECRIRE: {r['col']}
 Type: {r['typ']}
-Decris en une phrase courte ce que contient cette colonne.
+Decris en une phrase courte ce que contient UNIQUEMENT la colonne {r['col']}, pas la table.
 Indique si elle contient une donnee personnelle sensible (identifiant, nom, adresse, date de naissance...).
 Utilise seulement les informations ci-dessus, n'invente rien.
 Reponds en JSON."""
