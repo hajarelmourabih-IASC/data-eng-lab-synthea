@@ -1,0 +1,352 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "998328a5-3581-476b-b5c3-c588c5d05a8f",
+  "location" : "s3a://lakehouse/lake/warehouse/synthea/patients",
+  "last-sequence-number" : 2,
+  "last-updated-ms" : 1796580861791,
+  "last-column-id" : 25,
+  "current-schema-id" : 1,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "Id",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 2,
+      "name" : "BIRTHDATE",
+      "required" : false,
+      "type" : "date"
+    }, {
+      "id" : 3,
+      "name" : "DEATHDATE",
+      "required" : false,
+      "type" : "date"
+    }, {
+      "id" : 4,
+      "name" : "SSN",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 5,
+      "name" : "DRIVERS",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 6,
+      "name" : "PASSPORT",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 7,
+      "name" : "PREFIX",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 8,
+      "name" : "FIRST",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 9,
+      "name" : "LAST",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 10,
+      "name" : "SUFFIX",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 11,
+      "name" : "MAIDEN",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 12,
+      "name" : "MARITAL",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 13,
+      "name" : "RACE",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 14,
+      "name" : "ETHNICITY",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 15,
+      "name" : "GENDER",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 16,
+      "name" : "BIRTHPLACE",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 17,
+      "name" : "ADDRESS",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 18,
+      "name" : "CITY",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 19,
+      "name" : "STATE",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 20,
+      "name" : "COUNTY",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 21,
+      "name" : "ZIP",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 22,
+      "name" : "LAT",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 23,
+      "name" : "LON",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 24,
+      "name" : "HEALTHCARE_EXPENSES",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 25,
+      "name" : "HEALTHCARE_COVERAGE",
+      "required" : false,
+      "type" : "double"
+    } ]
+  }, {
+    "type" : "struct",
+    "schema-id" : 1,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "Id",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 2,
+      "name" : "BIRTHDATE",
+      "required" : false,
+      "type" : "date"
+    }, {
+      "id" : 3,
+      "name" : "DEATHDATE",
+      "required" : false,
+      "type" : "date"
+    }, {
+      "id" : 4,
+      "name" : "SSN",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 5,
+      "name" : "DRIVERS",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 6,
+      "name" : "PASSPORT",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 7,
+      "name" : "PREFIX",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 8,
+      "name" : "FIRST",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 9,
+      "name" : "LAST",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 10,
+      "name" : "SUFFIX",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 11,
+      "name" : "MAIDEN",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 12,
+      "name" : "MARITAL",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 13,
+      "name" : "RACE",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 14,
+      "name" : "ETHNICITY",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 15,
+      "name" : "GENDER",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 16,
+      "name" : "BIRTHPLACE",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 17,
+      "name" : "ADDRESS",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 18,
+      "name" : "CITY",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 19,
+      "name" : "STATE",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 20,
+      "name" : "COUNTY",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 21,
+      "name" : "ZIP",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 22,
+      "name" : "LAT",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 23,
+      "name" : "LON",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 24,
+      "name" : "HEALTHCARE_EXPENSES",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 25,
+      "name" : "HEALTHCARE_COVERAGE",
+      "required" : false,
+      "type" : "double"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ ]
+  } ],
+  "last-partition-id" : 999,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "root",
+    "write.parquet.compression-codec" : "zstd"
+  },
+  "current-snapshot-id" : 8721835558514120274,
+  "refs" : {
+    "main" : {
+      "snapshot-id" : 8721835558514120274,
+      "type" : "branch"
+    }
+  },
+  "snapshots" : [ {
+    "sequence-number" : 1,
+    "snapshot-id" : 4201400349580500232,
+    "timestamp-ms" : 1796423700277,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1796423632995",
+      "added-data-files" : "1",
+      "added-records" : "3539",
+      "added-files-size" : "312733",
+      "changed-partition-count" : "1",
+      "total-records" : "3539",
+      "total-files-size" : "312733",
+      "total-data-files" : "1",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0",
+      "engine-version" : "3.5.3",
+      "app-id" : "local-1796423632995",
+      "engine-name" : "spark",
+      "iceberg-version" : "Apache Iceberg 1.6.1 (commit 8e9d59d299be42b0bca9461457cd1e95dbaad086)"
+    },
+    "manifest-list" : "s3a://lakehouse/lake/warehouse/synthea/patients/metadata/snap-4201400349580500232-1-b2cf6e64-8519-48f7-8254-427f3a710454.avro",
+    "schema-id" : 0
+  }, {
+    "sequence-number" : 2,
+    "snapshot-id" : 8721835558514120274,
+    "timestamp-ms" : 1796580861791,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1796580815296",
+      "added-data-files" : "1",
+      "added-records" : "3539",
+      "added-files-size" : "312774",
+      "changed-partition-count" : "1",
+      "total-records" : "3539",
+      "total-files-size" : "312774",
+      "total-data-files" : "1",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0",
+      "engine-version" : "3.5.3",
+      "app-id" : "local-1796580815296",
+      "engine-name" : "spark",
+      "iceberg-version" : "Apache Iceberg 1.6.1 (commit 8e9d59d299be42b0bca9461457cd1e95dbaad086)"
+    },
+    "manifest-list" : "s3a://lakehouse/lake/warehouse/synthea/patients/metadata/snap-8721835558514120274-1-c2ebc121-e17f-44d9-93ec-3cdf5e38f687.avro",
+    "schema-id" : 1
+  } ],
+  "statistics" : [ ],
+  "partition-statistics" : [ ],
+  "snapshot-log" : [ {
+    "timestamp-ms" : 1796423700277,
+    "snapshot-id" : 4201400349580500232
+  }, {
+    "timestamp-ms" : 1796580861791,
+    "snapshot-id" : 8721835558514120274
+  } ],
+  "metadata-log" : [ {
+    "timestamp-ms" : 1796423700277,
+    "metadata-file" : "s3a://lakehouse/lake/warehouse/synthea/patients/metadata/v1.metadata.json"
+  } ]
+}

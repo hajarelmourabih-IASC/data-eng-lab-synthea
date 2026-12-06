@@ -1,0 +1,118 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "14b1bbf5-a984-40a0-9a94-e2d671ac1932",
+  "location" : "s3a://lakehouse/lake/warehouse/synthea/fhir_patient",
+  "last-sequence-number" : 1,
+  "last-updated-ms" : 1796580840769,
+  "last-column-id" : 10,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "resource_id",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 2,
+      "name" : "patient_ref",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 3,
+      "name" : "encounter_ref",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 4,
+      "name" : "gender",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 5,
+      "name" : "birth_date",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 6,
+      "name" : "deceased",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 7,
+      "name" : "city",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 8,
+      "name" : "state",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 9,
+      "name" : "postal_code",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 10,
+      "name" : "marital_status",
+      "required" : false,
+      "type" : "string"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ ]
+  } ],
+  "last-partition-id" : 999,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "root",
+    "write.parquet.compression-codec" : "zstd"
+  },
+  "current-snapshot-id" : 2557892886257433099,
+  "refs" : {
+    "main" : {
+      "snapshot-id" : 2557892886257433099,
+      "type" : "branch"
+    }
+  },
+  "snapshots" : [ {
+    "sequence-number" : 1,
+    "snapshot-id" : 2557892886257433099,
+    "timestamp-ms" : 1796580840769,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1796580815296",
+      "added-data-files" : "3",
+      "added-records" : "60",
+      "added-files-size" : "11596",
+      "changed-partition-count" : "1",
+      "total-records" : "60",
+      "total-files-size" : "11596",
+      "total-data-files" : "3",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0",
+      "engine-version" : "3.5.3",
+      "app-id" : "local-1796580815296",
+      "engine-name" : "spark",
+      "iceberg-version" : "Apache Iceberg 1.6.1 (commit 8e9d59d299be42b0bca9461457cd1e95dbaad086)"
+    },
+    "manifest-list" : "s3a://lakehouse/lake/warehouse/synthea/fhir_patient/metadata/snap-2557892886257433099-1-838a6e37-1f46-492e-8b6f-c79c6544f9f5.avro",
+    "schema-id" : 0
+  } ],
+  "statistics" : [ ],
+  "partition-statistics" : [ ],
+  "snapshot-log" : [ {
+    "timestamp-ms" : 1796580840769,
+    "snapshot-id" : 2557892886257433099
+  } ],
+  "metadata-log" : [ ]
+}
