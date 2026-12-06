@@ -1,0 +1,6 @@
+﻿table;couche;colonne;type;description;sensible;correct (oui/partiel/non)
+synthea.allergies;silver;CODE;int;Table contenant des informations sur les allergies de patients, incluant les dates d'entrée et de sortie, le patient, le code de l'allergie et la description de l'allergie.;non;
+synthea.allergies;silver;DESCRIPTION;string;Table contenant des informations sur les allergies de patients, incluant les dates d'entrée et de sortie, le patient, le code de l'allergie et la description de l'allergie.;non;
+synthea.allergies;silver;ENCOUNTER;string;Table contenant des informations sur les allergies de patients, incluant les dates d'entrée et de sortie, le patient, le code de l'allergie et la description de l'allergie.;non;
+synthea.allergies;silver;PATIENT;string;Table contenant des informations sur les allergies de patients, incluant les dates d'entrée et de sortie, le patient, le code de l'allergie et la description de l'allergie.;non;
+synthea.allergies;silver;START;date;Table contenant des informations sur les allergies de patients, incluant les dates d'entrée et de sortie, le patient, le code de l'allergie et la description de l'allergie.;non;
