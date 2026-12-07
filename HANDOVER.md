@@ -72,3 +72,18 @@
 - Biais de formulation : 'consultation' dans 20/38 descriptions (v1) ; 32/38 descriptions commencent par 'Catalogue' (v2).
 - Reste a faire : relire les notes, faire valider la reference de colonnes sensibles par l'encadrant,
   idealement faire noter les 38 lignes par une 2e personne et calculer l'accord.
+
+## Etat final du lakehouse et de l'annotation LLM
+- MinIO : 23 tables Silver et 6 tables Gold (Iceberg), plus une table de demonstration demo.versions (versionnement).
+- Image MinIO : pgsty/silo:latest (variante non officielle de MinIO, console SILO).
+- Corrections : ZIP stocke en texte (patients, payers), tables FHIR aplaties, Gold DNA ajoute.
+- Ordre des scripts :
+  1. scripts/stage_dicom.py
+  2. scripts/spark_lakehouse_s3.py (Bronze -> Silver et Gold, Spark dans Docker)
+  3. scripts/corrections_lakehouse.py (Gold DNA, FHIR aplati, demo versionnement ; FIX_ZIP=1 pour le ZIP)
+  4. verifications : verify_lakehouse.py, verify_counts.py, verify_gold.py (verify_gold.py se lance dans Docker, pyspark est absent hors conteneur)
+  5. annotation LLM (Ollama avec llama3.2, Neo4j demarre) : annoter_llm.py (38 jeux), annoter_colonnes_lakehouse.py (239 colonnes), finir_llm_lakehouse.py gold
+  6. notation : noter_interactif.py tables | echantillon | gold, normaliser_notes.py, puis finir_llm_lakehouse.py bilan
+- Resultats de notation : tables 22 oui / 6 partiel / 1 non (29) ; echantillon de 30 colonnes 16 / 10 / 4 ; Gold v1 7 / 5 / 6 et Gold v2 9 / 7 / 2 (18 elements).
+- Limites : reference de colonnes sensibles non validee par l'encadrant ; une seule execution de llama3.2 ; notation des tables et de l'echantillon faite avec l'aide d'un assistant puis relue ;
+  echantillon de 30 colonnes sur 239 ; le LLM ne voit que les noms de colonnes et invente parfois des exemples de valeurs ; les concepts sont attribues par regle apres des essais LLM negatifs.

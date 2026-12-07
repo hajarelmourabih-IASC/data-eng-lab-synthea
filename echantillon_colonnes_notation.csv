@@ -1,0 +1,31 @@
+﻿table;couche;colonne;type;description;sensible;correct (oui/partiel/non)
+gold.patients_par_genre;gold;genre;string;La colonne 'genre' contient des valeurs de type string qui représentent les genres masculin ou féminin des patients.;non;oui
+gold.patients_par_genre;gold;nb_patients;long;La colonne nb_patients contient le nombre de patients par genre.;non;oui
+synthea.careplans;silver;CODE;long;La colonne CODE contient des codes de raison pour les carences médicales, tels que les codes de maladies, les codes de traitements, les codes de médicaments, etc.;non;partiel
+synthea.careplans;silver;DESCRIPTION;string;La colonne DESCRIPTION contient des raisons de soins médicaux, telles que des problèmes de santé, des médicaments, des traitements, etc.;non;partiel
+synthea.careplans;silver;ENCOUNTER;string;La colonne ENCOUNTER contient des codes de visite médicale, tels que 'ADT$D' pour une visite de déclaration de décès ou 'ADT$A' pour une visite de début de traitement.;non;non
+synthea.devices;silver;DESCRIPTION;string;Contient les informations de description des appareils médicaux;non;oui
+synthea.devices;silver;ENCOUNTER;string;La colonne ENCOUNTER contient des codes de visite médicale, tels que 'ADT$D' pour une visite de détection de maladies ou 'ADT$A' pour une visite de suivi.;non;non
+synthea.devices;silver;STOP;string;La colonne STOP contient des codes de terminaison des interventions médicales.;non;non
+synthea.dicom_metadata;silver;BitsAllocated;int;La colonne BitsAllocated contient le nombre de bits alloués pour stocker les données d'une image médicale.;non;oui
+synthea.dicom_metadata;silver;StudyDescription;string;La colonne StudyDescription contient une description du sujet de l'étude, tel que le nom du sujet, la date de l'étude, etc.;non;partiel
+synthea.encounters;silver;BASE_ENCOUNTER_COST;double;La colonne BASE_ENCounter_COST contient les coûts totaux de l'encounter, calculés en fonction des factures et des couvertures payées.;non;partiel
+synthea.encounters;silver;ORGANIZATION;string;La colonne ORGANIZATION contient les noms des organisations impliquées dans les rendez-vous médicaux, telles que les hôpitaux, les cliniques ou les sociétés d'assurance maladie.;non;partiel
+synthea.encounters;silver;PAYER;string;La colonne PAYER contient les informations de paiement des patients, telles que les assureurs de santé ou les organismes de sécurité sociale.;non;partiel
+synthea.encounters;silver;PROVIDER;string;La colonne PROVIDER contient les noms des professionnels de la santé qui ont participé aux rendez-vous.;non;partiel
+synthea.encounters;silver;START;timestamptz;La colonne START contient la date et l'heure de début de l'encounter.;non;oui
+synthea.fhir_condition;silver;patient_ref;string;La colonne patient_ref contient des identifiants de patients, qui sont des références uniques vers les enregistrements de patients dans le système.;oui;oui
+synthea.imaging_studies;silver;MODALITY_DESCRIPTION;string;La colonne MODALITY_DESCRIPTION contient des descriptions de modalités d'imagerie médicale telles que 'IRM', 'RAI', 'CT', etc.;non;partiel
+synthea.medications;silver;STOP;timestamptz;La colonne STOP contient une date et une heure de fin de traitement ou de prescription.;non;oui
+synthea.organizations;silver;ADDRESS;string;La colonne ADDRESS contient uniquement les adresses des organisations, qui sont des chaînes de caractères représentant les adresses physiques des entreprises.;non;oui
+synthea.organizations;silver;LON;double;La colonne LON contient les longitudes de coordonnées géographiques des organisations.;non;oui
+synthea.patients;silver;BIRTHDATE;date;La colonne BIRTHDATE contient les dates de naissance des patients, sans autres informations.;oui;oui
+synthea.patients;silver;COUNTY;string;La colonne COUNTY contient uniquement les noms de comtés, sans informations personnelles sensibles.;non;oui
+synthea.patients;silver;LAST;string;La colonne LAST contient uniquement les noms de famille des patients, sans aucun autre élément personnel.;non;oui
+synthea.patients;silver;MAIDEN;string;La colonne MAIDEN contient uniquement les noms de femme, sans précision sur les informations personnelles sensibles.;non;partiel
+synthea.patients;silver;SUFFIX;string;La colonne SUFFIX contient des suffixes aléatoires sans signification spécifique, sans lien avec les informations personnelles des patients.;non;partiel
+synthea.payer_transitions;silver;START_YEAR;int;La colonne START_YEAR contient les années de début de chaque transition de paiement.;non;oui
+synthea.payers;silver;CITY;string;La colonne CITY contient les noms de villes où les payeurs sont basés.;non;oui
+synthea.payers;silver;Id;string;La colonne UNIQUE_CUSTOMERS contient un ensemble de codes uniques attribués à chaque client unique, sans tenir compte de l'identifiant personnel.;non;non
+synthea.payers;silver;MEMBER_MONTHS;int;La colonne MEMBER_MONTHS contient le nombre de mois pendant lesquels un membre a été actif.;non;oui
+synthea.supplies;silver;QUANTITY;string;La colonne QUANTITY contient des quantités de produits médicaux ou de matériels.;non;oui
